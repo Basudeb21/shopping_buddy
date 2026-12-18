@@ -1,0 +1,85 @@
+/* ================================
+   SECONDARY NAVIGATION
+================================ */
+
+.secondary-nav {
+    height: 46px;
+    min-height: 46px;
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    background: var(--background-secondary);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-items {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    height: 32px;
+    padding: 0 12px;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    color: var(--text-secondary);
+    font-size: 10px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.nav-item:hover {
+    background: var(--panel-hover);
+    color: var(--text-primary);
+}
+
+.nav-item.active {
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-color: rgba(54, 197, 232, 0.2);
+}
+
+.nav-item svg {
+    flex-shrink: 0;
+}
+
+/* ================================
+   NEW RECOMMENDATION NOTIFICATION
+================================ */
+
+.nav-item.has-new-recommendations {
+    position: relative;
+    color: var(--accent);
+}
+
+.recommendation-notification {
+    width: 8px;
+    height: 8px;
+    min-width: 8px;
+    border-radius: 50%;
+    background: #a78bfa;
+    box-shadow: 0 0 8px rgba(167, 139, 250, 0.8);
+    animation: recommendation-blink 1s infinite ease-in-out;
+}
+
+@keyframes recommendation-blink {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.2;
+        transform: scale(0.7);
+    }
+}

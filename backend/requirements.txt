@@ -1,0 +1,44 @@
+
+# ==========================================
+# AI Price Comparison Agent
+# Python Dependencies
+# ==========================================
+
+# LangChain & Agent Workflow
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langgraph
+
+# Data Validation
+pydantic
+pydantic-settings
+
+# Web Scraping & HTTP
+beautifulsoup4
+httpx
+lxml
+
+# Database & ORM
+sqlalchemy
+
+# Environment & Configuration
+python-dotenv
+
+# Logging & Utilities
+rich
+tenacity
+
+# Date & Time
+python-dateutil
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
+
+# API & Real-time Communication
+fastapi
+uvicorn[standard]
+websockets

@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment
+.env
+.env.*
+
+# Node
+node_modules/
+
+# Electron builds
+**/release/
+**/win-unpacked/
+**/dist/
+**/dist-electron/
+**/out/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

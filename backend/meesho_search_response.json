@@ -1,0 +1,2824 @@
+{
+  "enable": false,
+  "catalogs": [
+    {
+      "doMarker": false,
+      "id": 170021235,
+      "hero_pid": 511775263,
+      "name": "Classy Baby Pillows",
+      "category_id": 2484,
+      "sub_sub_category_name": "Pillows & Pillow Covers",
+      "min_catalog_price": 161,
+      "min_product_price": 161,
+      "description": "Classy Baby Pillows",
+      "full_details": "Pillow Fabric: Cotton\nPillow Cover Fabric: Cotton\nPrint Or Pattern Type: 3D Printed\nType: Baby Pillow\nNet Quantity (N): 1\nSizes: \nFree Size\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Classy Baby Pillows*\nPillow Fabric: Cotton\nPillow Cover Fabric: Cotton\nPrint Or Pattern Type: 3D Printed\nType: Baby Pillow\nNet Quantity (N): 1\nSizes: \nFree Size\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/170021235/cover/1/2/3edc8ef97d12246905b9975c5a5e2543398f3d32d06cbd90286cf6893a99d5f0ca8803aeec8987fa22b441ca5aa9e048f8e1a45ad28d5af1d4b83390c3a8861f_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/170021235/collages/1/1/3edc8ef97d12246905b9975c5a5e2543398f3d32d06cbd90286cf6893a99d5f0ca8803aeec8987fa22b441ca5aa9e048f8e1a45ad28d5af1d4b83390c3a8861f.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2025-03-17 16:05:49",
+      "created_iso": "2025-03-17T16:05:49+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 3.9,
+        "absolute_average_rating": 0,
+        "average_rating_str": "3.9",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 1222
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 511775263,
+          "url": "https://images.meesho.com/images/products/511775263/ch5t4_512.jpg"
+        }
+      ],
+      "activated": "2025-03-18 11:17:12",
+      "activated_iso": "2025-03-18T11:17:12+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹134 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 22
+          },
+          {
+            "type": "return_options",
+            "amount": 5
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/8gp4bj?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "ABCD Learning Toys Cushion Best for Birthday Gift, Red Colour Kids Learning Cushion Book",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "GJ",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/511775263/ch5t4_512.jpg"
+      ],
+      "product_id": "8gp4bj",
+      "slug": "abcd-learning-toys-cushion-best-for-birthday-gift-red-colour-kids-learning-cushion-book",
+      "original_slug": "abcd-learning-toys-cushion-best-for-birthday-gift-red-colour-kids-learning-cushion-book",
+      "isAdProduct": false,
+      "original_product_id": 511775263,
+      "catalogId": 170021235
+    },
+    {
+      "doMarker": false,
+      "id": 133156938,
+      "hero_pid": 443084317,
+      "name": "Classic Kids Money Banks",
+      "category_id": 2564,
+      "sub_sub_category_name": "Money Banks",
+      "min_catalog_price": 125,
+      "min_product_price": 125,
+      "description": "Classic Kids Money Banks",
+      "full_details": "Material: Wood\nType: Handicraft Piggy Bank\nBattery Required: No\nBattery Included: No\nRecommended Age: Variable (Product Dependent)\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Classic Kids Money Banks*\nMaterial: Wood\nType: Handicraft Piggy Bank\nBattery Required: No\nBattery Included: No\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 1 Day\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 4,
+      "image": "https://images.meesho.com/images/catalogs/133156938/cover/1/2/79d51c7d175e7d739bd04df4d8f0eea1d8cb56c38a677ed5fbd6fb0493e9c6a60cc2a6458ab5b224cb70f7375b15b6c9af0036b3358fdea142a93dd913d1abfa_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/133156938/collages/1/1/79d51c7d175e7d739bd04df4d8f0eea1d8cb56c38a677ed5fbd6fb0493e9c6a60cc2a6458ab5b224cb70f7375b15b6c9af0036b3358fdea142a93dd913d1abfa.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-09-14 16:14:08",
+      "created_iso": "2024-09-14T16:14:08+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.3,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.3",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 4185
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "tags": [
+        {
+          "name": "NEXT DAY DISPATCH"
+        }
+      ],
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "value_prop_tag": {
+        "name": "NEXT DAY DISPATCH"
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 443084317,
+          "url": "https://images.meesho.com/images/products/443084317/4jpbp_512.jpg"
+        },
+        {
+          "id": 443084315,
+          "url": "https://images.meesho.com/images/products/443084315/6kdbg_512.jpg"
+        },
+        {
+          "id": 443084318,
+          "url": "https://images.meesho.com/images/products/443084318/qyp8k_512.jpg"
+        },
+        {
+          "id": 443084316,
+          "url": "https://images.meesho.com/images/products/443084316/upyu1_512.jpg"
+        }
+      ],
+      "activated": "2024-09-15 09:58:37",
+      "activated_iso": "2024-09-15T09:58:37+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹100 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 20
+          },
+          {
+            "type": "return_options",
+            "amount": 5
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/7bsu1p?utm_source=s",
+      "product_attributes": [
+        "No",
+        "Handicraft Piggy Bank"
+      ],
+      "hero_product_name": "Craftzo Coin Bank | Money Bank | Piggy Bank | Birthday Return Gift",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "RJ",
+      "affiliate_commission_text": "8.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/443084317/4jpbp_512.jpg"
+      ],
+      "product_id": "7bsu1p",
+      "slug": "craftzo-coin-bank-money-bank-piggy-bank-birthday-return-gift",
+      "original_slug": "craftzo-coin-bank-money-bank-piggy-bank-birthday-return-gift",
+      "isAdProduct": false,
+      "original_product_id": 443084317,
+      "catalogId": 133156938
+    },
+    {
+      "doMarker": false,
+      "id": 126339511,
+      "hero_pid": 425953799,
+      "name": "Essential Kids Indoor Climbers & Play",
+      "category_id": 2564,
+      "sub_sub_category_name": "Money Banks",
+      "min_catalog_price": 197,
+      "min_product_price": 197,
+      "description": "Essential Kids Indoor Climbers & Play",
+      "full_details": "Material: Plastic\nType: Activity Centres\nRecommended Age: 5-7 Years\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Essential Kids Indoor Climbers & Play*\nMaterial: Plastic\nType: Handicraft Piggy Bank\nBattery Required: No\nBattery Included: No\nRecommended Age: 2-4 Years\nNet Quantity (N): 1\n\nDispatch: 1 Day\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/126339511/cover/1/2/c3f587d6c23048f6ff79a4246746f4fc4e566a2c0f72f7287f3a38755be420cf53ba115b6811d2ed0ef94f195e41970e54acae45a704d618c5e1d3fd9ee7cec1_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/126339511/collages/1/1/c3f587d6c23048f6ff79a4246746f4fc4e566a2c0f72f7287f3a38755be420cf53ba115b6811d2ed0ef94f195e41970e54acae45a704d618c5e1d3fd9ee7cec1.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-07-09 15:01:21",
+      "created_iso": "2024-07-09T15:01:21+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.4",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 5521
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 425953799,
+          "url": "https://images.meesho.com/images/products/425953799/hvyw3_512.jpg"
+        }
+      ],
+      "activated": "2024-07-10 14:05:25",
+      "activated_iso": "2024-07-10T14:05:25+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹174 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 23
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/71lo1z?utm_source=s",
+      "product_attributes": [
+        "No",
+        "Handicraft Piggy Bank"
+      ],
+      "hero_product_name": "money bank piggy bank coin bank saving bank kids toys indoor toys kids toys learning toys birthday gift gift return",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "HR",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/425953799/hvyw3_512.jpg"
+      ],
+      "product_id": "71lo1z",
+      "slug": "money-bank-piggy-bank-coin-bank-saving-bank-kids-toys-indoor-toys-kids-toys-learning-toys-birthday-gift-gift-return",
+      "original_slug": "money-bank-piggy-bank-coin-bank-saving-bank-kids-toys-indoor-toys-kids-toys-learning-toys-birthday-gift-gift-return",
+      "isAdProduct": false,
+      "original_product_id": 425953799,
+      "catalogId": 126339511
+    },
+    {
+      "doMarker": false,
+      "id": 132640295,
+      "hero_pid": 441814076,
+      "name": "Trendy Pretend Play Sets",
+      "category_id": 2550,
+      "sub_sub_category_name": "Pretend Play Sets",
+      "min_catalog_price": 191,
+      "min_product_price": 191,
+      "description": "Trendy Pretend Play Sets",
+      "full_details": "Material: Plastic\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Trendy Pretend Play Sets*\nMaterial: Plastic\n\nDispatch: 2 Days\nEasy Returns Available In Case Of Any Issue\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/132640295/cover/1/2/2f578072f55572a989cf0a13ae7c9a344d6875d9598f002bb02088414356f8106f3d2558c53851e55211fdc017bc5964ffc5ca7dd2d32f7ba19dfba9e05eca64_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/132640295/collages/1/1/2f578072f55572a989cf0a13ae7c9a344d6875d9598f002bb02088414356f8106f3d2558c53851e55211fdc017bc5964ffc5ca7dd2d32f7ba19dfba9e05eca64.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-09-10 19:38:16",
+      "created_iso": "2024-09-10T19:38:16+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.1,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.1",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 245
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "tags": [
+        {
+          "name": "NEXT DAY DISPATCH"
+        }
+      ],
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "value_prop_tag": {
+        "name": "NEXT DAY DISPATCH"
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 441814076,
+          "url": "https://images.meesho.com/images/products/441814076/jfmpk_512.jpg"
+        }
+      ],
+      "activated": "2024-09-11 10:09:48",
+      "activated_iso": "2024-09-11T10:09:48+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹164 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 27
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/7b1lx8?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "Doctor Playset For Kids, Pretend Play Doctor Set With Foldable Suitcase For Kids, Doctor Kit Toyset For Kids doctor doctor doctor kit doctor set toy doctor sets doctor pink roleplay toys doctor set for kids learning toys doctor role play game new toys birthday gift for kids educational toys",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "HR",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/441814076/jfmpk_512.jpg"
+      ],
+      "product_id": "7b1lx8",
+      "slug": "doctor-playset-for-kids-pretend-play-doctor-set-with-foldable-suitcase-for-kids-doctor-kit-toyset-for-kids-doctor-doctor-doctor-kit-doctor-set-toy-doctor-sets-doctor-pink-roleplay-toys-doctor-set-for-kids-learning-toys-doctor-role-play-game-new-toys-birthday-gift-for-kids-educational-toys",
+      "original_slug": "doctor-playset-for-kids-pretend-play-doctor-set-with-foldable-suitcase-for-kids-doctor-kit-toyset-for-kids-doctor-doctor-doctor-kit-doctor-set-toy-doctor-sets-doctor-pink-roleplay-toys-doctor-set-for-kids-learning-toys-doctor-role-play-game-new-toys-birthday-gift-for-kids-educational-toys",
+      "isAdProduct": false,
+      "original_product_id": 441814076,
+      "catalogId": 132640295
+    },
+    {
+      "doMarker": false,
+      "id": 138853158,
+      "hero_pid": 455345297,
+      "name": "Essential Teddy Bears",
+      "category_id": 4495,
+      "sub_sub_category_name": "Teddy Bears",
+      "min_catalog_price": 287,
+      "min_product_price": 287,
+      "description": "Essential Teddy Bears",
+      "full_details": "Material: Cotton\nNet Quantity (N): 1\nAge: 1-2Years\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Essential Teddy Bears*\nMaterial: Cotton\nNet Quantity (N): 1\nAge: 1-2Years\n\nDispatch: 1 Day\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/138853158/cover/1/2/ef85764348a973355aa1c47829619bae8afd46193d1e4289a82da7c7d58c2bf91add690dd9016eb4674b78f0d81b492e706cea396580935734f68a2a83bb3440_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/138853158/collages/1/1/ef85764348a973355aa1c47829619bae8afd46193d1e4289a82da7c7d58c2bf91add690dd9016eb4674b78f0d81b492e706cea396580935734f68a2a83bb3440.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-10-27 00:36:17",
+      "created_iso": "2024-10-27T00:36:17+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 3.7,
+        "absolute_average_rating": 0,
+        "average_rating_str": "3.7",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 1260
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "tags": [
+        {
+          "name": "NEXT DAY DISPATCH"
+        }
+      ],
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "value_prop_tag": {
+        "name": "NEXT DAY DISPATCH"
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 455345297,
+          "url": "https://images.meesho.com/images/products/455345297/od32k_512.jpg"
+        }
+      ],
+      "activated": "2024-12-02 19:22:29",
+      "activated_iso": "2024-12-02T19:22:29+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹233 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 52
+          },
+          {
+            "type": "return_options",
+            "amount": 2
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/7j3moh?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "3 Feet Red Cute And Soft Teddy For Girls, Teddy Day, Soft Toys For Kids, Wife, Husband, Boyfriend-Girlfriend, Birthday Gift, Wedding, Anniversary, Valentine day, Home Decoration and Gift For Couple Special Original Size with Neck Bow Soft Plush Fabric.",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "DL",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/455345297/od32k_512.jpg"
+      ],
+      "product_id": "7j3moh",
+      "slug": "3-feet-red-cute-and-soft-teddy-for-girls-teddy-day-soft-toys-for-kids-wife-husband-boyfriend-girlfriend-birthday-gift-wedding-anniversary-valentine-day-home-decoration-and-gift-for-couple-special-original-size-with-neck-bow-soft-plush-fabric",
+      "original_slug": "3-feet-red-cute-and-soft-teddy-for-girls-teddy-day-soft-toys-for-kids-wife-husband-boyfriend-girlfriend-birthday-gift-wedding-anniversary-valentine-day-home-decoration-and-gift-for-couple-special-original-size-with-neck-bow-soft-plush-fabric",
+      "isAdProduct": false,
+      "original_product_id": 455345297,
+      "catalogId": 138853158
+    },
+    {
+      "doMarker": false,
+      "id": 162006352,
+      "hero_pid": 496985769,
+      "name": "Attractive Kids Money Banks",
+      "category_id": 2564,
+      "sub_sub_category_name": "Money Banks",
+      "min_catalog_price": 245,
+      "min_product_price": 245,
+      "description": "Attractive Kids Money Banks",
+      "full_details": "Material: Plastic\nType: Hut Shape Piggy Bank\nBattery Required: No\nBattery Included: No\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Attractive Kids Money Banks*\nMaterial: Plastic\nType: Hut Shape Piggy Bank\nBattery Required: No\nBattery Included: No\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 1 Day\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/162006352/cover/1/2/a3bf2a3da76bad0504e4833697aa27e0e89a9980e1325f94a0f1a5f5f0e0936947e4d8d21436a72cb33aa229d69a9e4093e3f373fde169ffa79676e7cd5fdfe4_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/162006352/collages/1/1/a3bf2a3da76bad0504e4833697aa27e0e89a9980e1325f94a0f1a5f5f0e0936947e4d8d21436a72cb33aa229d69a9e4093e3f373fde169ffa79676e7cd5fdfe4.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2025-02-15 17:41:08",
+      "created_iso": "2025-02-15T17:41:08+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.4",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 839
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 496985769,
+          "url": "https://images.meesho.com/images/products/496985769/owguq_512.jpg"
+        }
+      ],
+      "activated": "2025-02-16 11:18:41",
+      "activated_iso": "2025-02-16T11:18:41+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹222 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 23
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/87w4o9?utm_source=s",
+      "product_attributes": [
+        "No",
+        "Hut Shape Piggy Bank"
+      ],
+      "hero_product_name": "Hut Shaped Coin Box for Kids - Money Saving Piggy Bank with DIY Kawaii Stickers, Gullak for Kids, Coin Bank with Handle, Lock and Key, Birthday Return Gifts for Kids (Random Color)",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "HR",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/496985769/owguq_512.jpg"
+      ],
+      "product_id": "87w4o9",
+      "slug": "hut-shaped-coin-box-for-kids-money-saving-piggy-bank-with-diy-kawaii-stickers-gullak-for-kids-coin-bank-with-handle-lock-and-key-birthday-return-gifts-for-kids-random-color",
+      "original_slug": "hut-shaped-coin-box-for-kids-money-saving-piggy-bank-with-diy-kawaii-stickers-gullak-for-kids-coin-bank-with-handle-lock-and-key-birthday-return-gifts-for-kids-random-color",
+      "isAdProduct": false,
+      "original_product_id": 496985769,
+      "catalogId": 162006352
+    },
+    {
+      "doMarker": false,
+      "id": 83070058,
+      "hero_pid": 284086923,
+      "name": "Elegant Gifting Mugs",
+      "category_id": 3111,
+      "sub_sub_category_name": "Gifting Mugs",
+      "min_catalog_price": 157,
+      "min_product_price": 157,
+      "description": "Elegant Gifting Mugs",
+      "full_details": "Material: Ceramic\nProduct Breadth: 10 cm\nProduct Height: Variable (Product Dependent) cm\nProduct Length: 10 cm\nNet Quantity (N): 1\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Elegant Gifting Mugs*\nMaterial: Ceramic\nProduct Breadth: 10 cm\nProduct Height: Product Dependent cm\nProduct Length: 10 cm\nNet Quantity (N): 1\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 4,
+      "image": "https://images.meesho.com/images/catalogs/83070058/cover/1/2/36bcfaafab09f428b99cd0c54ff7e295793e86b2d5271ff2b739587711ca01d2d0a4b1bb2863bef4daef769034f6e39517a51b3223687fe2546381b47ba48366_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/83070058/collages/1/1/36bcfaafab09f428b99cd0c54ff7e295793e86b2d5271ff2b739587711ca01d2d0a4b1bb2863bef4daef769034f6e39517a51b3223687fe2546381b47ba48366.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2023-05-20 14:21:34",
+      "created_iso": "2023-05-20T14:21:34+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.4",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 1437
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 284086923,
+          "url": "https://images.meesho.com/images/products/284086923/lp90t_512.jpg"
+        },
+        {
+          "id": 284086926,
+          "url": "https://images.meesho.com/images/products/284086926/0iqmo_512.jpg"
+        },
+        {
+          "id": 284086924,
+          "url": "https://images.meesho.com/images/products/284086924/hr7xf_512.jpg"
+        },
+        {
+          "id": 284086925,
+          "url": "https://images.meesho.com/images/products/284086925/o59xh_512.jpg"
+        }
+      ],
+      "activated": "2026-11-21 13:46:06",
+      "activated_iso": "2026-11-21T13:46:06+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹135 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 19
+          },
+          {
+            "type": "return_options",
+            "amount": 3
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/4p4yvf?utm_source=s",
+      "product_attributes": [
+        "Material: Ceramic",
+        "Ideal For: Friend"
+      ],
+      "hero_product_name": "Unicorn Kids Coffee Mug For Girls|Boys| Friend|Cousin|Girlfriend Best Gift For Birthday New Year Christmas Diwali .",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "RJ",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/284086923/lp90t_512.jpg"
+      ],
+      "product_id": "4p4yvf",
+      "slug": "unicorn-kids-coffee-mug-for-girlsboys-friendcousingirlfriend-best-gift-for-birthday-new-year-christmas-diwali",
+      "original_slug": "unicorn-kids-coffee-mug-for-girlsboys-friendcousingirlfriend-best-gift-for-birthday-new-year-christmas-diwali",
+      "isAdProduct": false,
+      "original_product_id": 284086923,
+      "catalogId": 83070058
+    },
+    {
+      "doMarker": false,
+      "id": 138604237,
+      "hero_pid": 454756495,
+      "name": "Trendy Toddler Toys",
+      "category_id": 2649,
+      "sub_sub_category_name": "Toddler Toys",
+      "min_catalog_price": 258,
+      "min_product_price": 258,
+      "description": "Fancy Accessories",
+      "full_details": "Material: Plastic\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Trendy Toddler Toys*\nBIS/ISI Certification Number: 0\nColour: Multicolor\nMaterial: Plastic\nNet Quantity (N): 1\nRecommended Age: 1 - 2 years\nType: Activity Centres\n\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/138604237/cover/1/2/1ef083ffd5a75d04b03f312fa47f1570b23f49d33ca219dcb06b0f861dd2c79ebc57c1e6ceffa0b7de5b4beb659a52024f83cc63d52b5c038c0080e9e012a870_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/138604237/collages/1/1/1ef083ffd5a75d04b03f312fa47f1570b23f49d33ca219dcb06b0f861dd2c79ebc57c1e6ceffa0b7de5b4beb659a52024f83cc63d52b5c038c0080e9e012a870.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-10-24 10:28:49",
+      "created_iso": "2024-10-24T10:28:49+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.0",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 520
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 454756495,
+          "url": "https://images.meesho.com/images/products/454756495/5vmus_512.jpg"
+        }
+      ],
+      "activated": "2024-10-25 01:42:56",
+      "activated_iso": "2024-10-25T01:42:56+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹233 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 25
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/7ir0cv?utm_source=s",
+      "product_attributes": [
+        "Material: Plastic"
+      ],
+      "hero_product_name": "Smile Duck Fun Musical Duck Stair Climbing Slide Track Game Toy Set for Kids Birthday Gift Purpose",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "GJ",
+      "affiliate_commission_text": "7.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/454756495/5vmus_512.jpg"
+      ],
+      "product_id": "7ir0cv",
+      "slug": "smile-duck-fun-musical-duck-stair-climbing-slide-track-game-toy-set-for-kids-birthday-gift-purpose",
+      "original_slug": "smile-duck-fun-musical-duck-stair-climbing-slide-track-game-toy-set-for-kids-birthday-gift-purpose",
+      "isAdProduct": false,
+      "original_product_id": 454756495,
+      "catalogId": 138604237
+    },
+    {
+      "doMarker": false,
+      "id": 626672064,
+      "hero_pid": 1172793363,
+      "name": "Puzzles",
+      "category_id": 1294,
+      "sub_sub_category_name": "Puzzles",
+      "min_catalog_price": 178,
+      "min_product_price": 178,
+      "description": "Stylo Board Puzzle",
+      "full_details": "Net Quantity (N): 1\n\nDispatch: 1-1 Days",
+      "share_text": "Catalog Name:*Puzzles*\nNet Quantity (N): 1\nNumber Of Pieces: 100 - 249 Pieces\nType: Board Puzzle\n\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/626672064/cover/1/2/d2b470fb030d2474b7d7a8597ade53b54ba79df18a17dcbd68d863a8d512eee3e0ae667b5c4c84d682190a186c2b8ae8b660ad35b9012546bd055b630b9e01bf_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/626672064/collages/1/1/d2b470fb030d2474b7d7a8597ade53b54ba79df18a17dcbd68d863a8d512eee3e0ae667b5c4c84d682190a186c2b8ae8b660ad35b9012546bd055b630b9e01bf.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-11-28 00:03:20",
+      "created_iso": "2026-11-28T00:03:20+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "supplier_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 3.9,
+        "absolute_average_rating": 0,
+        "average_rating_str": "3.9",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 32
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 1172793363,
+          "url": "https://images.meesho.com/images/products/1172793363/mknbj_512.jpg"
+        }
+      ],
+      "activated": "2026-11-28 00:03:36",
+      "activated_iso": "2026-11-28T00:03:36+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹160 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 18
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/je915f?utm_source=s",
+      "product_attributes": [
+        "Material: Wood"
+      ],
+      "hero_product_name": "Kids Montessori Slide Puzzle I Color & Pattern Matching Learning Toys for Kids, Wooden Color Coder Puzzle 4-8 Years I Birthday Gift for Boys & Girls",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "GJ",
+      "affiliate_commission_text": "7.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/1172793363/mknbj_512.jpg"
+      ],
+      "product_id": "je915f",
+      "slug": "kids-montessori-slide-puzzle-i-color-pattern-matching-learning-toys-for-kids-wooden-color-coder-puzzle-4-8-years-i-birthday-gift-for-boys-girls",
+      "original_slug": "kids-montessori-slide-puzzle-i-color-pattern-matching-learning-toys-for-kids-wooden-color-coder-puzzle-4-8-years-i-birthday-gift-for-boys-girls",
+      "isAdProduct": false,
+      "original_product_id": 1172793363,
+      "catalogId": 626672064
+    },
+    {
+      "doMarker": false,
+      "id": 184796735,
+      "hero_pid": 538461824,
+      "name": "Electronic Toys & games",
+      "category_id": 2654,
+      "sub_sub_category_name": "Electronic Toys & games",
+      "min_catalog_price": 160,
+      "min_product_price": 160,
+      "description": "Casual Kids Toy Figures",
+      "full_details": "Character: Spider Man\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Electronic Toys & games*\nBattery Available: No\nBattery Required: No\nBIS/ISI Certification Number: 0000000000\nBrand: Pluspicks\nMaterial: Plastic\nNet Quantity (N): 1\nRecommended Age: Above 4-6 Years\nType: Handheld Games\n\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/184796735/cover/1/2/abc575762aed89bffd0e89da381a7d82b3428dd896fe0fb8198ef7fb84121f7ccad97998921d0d79e1d32eaac9f1758bb5c5f15ed54b0c890145f4d4ca93ecd2_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/184796735/collages/1/1/abc575762aed89bffd0e89da381a7d82b3428dd896fe0fb8198ef7fb84121f7ccad97998921d0d79e1d32eaac9f1758bb5c5f15ed54b0c890145f4d4ca93ecd2.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2025-05-07 14:56:12",
+      "created_iso": "2025-05-07T14:56:12+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.0",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 4746
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 538461824,
+          "url": "https://images.meesho.com/images/products/538461824/f6ze2_512.jpg"
+        }
+      ],
+      "activated": "2025-05-08 11:21:26",
+      "activated_iso": "2025-05-08T11:21:26+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹127 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 33
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/8wl3sw?utm_source=s",
+      "product_attributes": [
+        "Brand: Pluspicks"
+      ],
+      "hero_product_name": "Spider Web Shooters Toy for Kids – Hero Launcher Wrist Toy Set | Fun & Educational | Sticky Wall Soft Bomb for Cosplay & Interactive Play | Birthday Gift (Pack of 1, Red)",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "GJ",
+      "affiliate_commission_text": "2.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/538461824/f6ze2_512.jpg"
+      ],
+      "product_id": "8wl3sw",
+      "slug": "spider-web-shooters-toy-for-kids-hero-launcher-wrist-toy-set-fun-educational-sticky-wall-soft-bomb-for-cosplay-interactive-play-birthday-gift-pack-of-1-red",
+      "original_slug": "spider-web-shooters-toy-for-kids-hero-launcher-wrist-toy-set-fun-educational-sticky-wall-soft-bomb-for-cosplay-interactive-play-birthday-gift-pack-of-1-red",
+      "isAdProduct": false,
+      "original_product_id": 538461824,
+      "catalogId": 184796735
+    },
+    {
+      "doMarker": false,
+      "id": 632155944,
+      "hero_pid": 1182821279,
+      "name": "Musical toys",
+      "category_id": 3115,
+      "sub_sub_category_name": "Musical Toys",
+      "min_catalog_price": 187,
+      "min_product_price": 187,
+      "description": "Casual Kids Reading & Writing Toys",
+      "full_details": "Area Of Development: Reading & Writing Development Toys & Kits\nCharacter: Educational\nColour: Multicolor\nNet Quantity (N): 1\nRecommended Age: 2-4 Years\nType: Shapes\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Musical toys*\nColour: Multicolor\nMaterial: Plastic\nNet Quantity (N): 1\nRecommended Age: 2-4 Years\n\nDispatch: 2 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/632155944/cover/1/2/393452fc56f3f0ca79c4143bd199a14e34f5545bd4652d35ea9ec749071fa4fc1c266331444c4e7c57e3ca3d6e1117fbdec5d4a004b0f6431c4cce6de034aedd_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/632155944/collages/1/1/393452fc56f3f0ca79c4143bd199a14e34f5545bd4652d35ea9ec749071fa4fc1c266331444c4e7c57e3ca3d6e1117fbdec5d4a004b0f6431c4cce6de034aedd.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-12-03 18:43:36",
+      "created_iso": "2026-12-03T18:43:36+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 3.6,
+        "absolute_average_rating": 0,
+        "average_rating_str": "3.6",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 5
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 1182821279,
+          "url": "https://images.meesho.com/images/products/1182821279/r06g6_512.jpg"
+        }
+      ],
+      "activated": "2026-12-03 18:43:51",
+      "activated_iso": "2026-12-03T18:43:51+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹160 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 27
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/jk7yqn?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": " Push and Go City Guard Police Car Toy for Kids with Flashing Lights and Music - Friction Patrol Vehicle with Sound Effects - Colour As Per Stock",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "GJ",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/1182821279/r06g6_512.jpg"
+      ],
+      "product_id": "jk7yqn",
+      "slug": "push-and-go-city-guard-police-car-toy-for-kids-with-flashing-lights-and-music-friction-patrol-vehicle-with-sound-effects-colour-as-per-stock",
+      "original_slug": "push-and-go-city-guard-police-car-toy-for-kids-with-flashing-lights-and-music-friction-patrol-vehicle-with-sound-effects-colour-as-per-stock",
+      "isAdProduct": false,
+      "original_product_id": 1182821279,
+      "catalogId": 632155944
+    },
+    {
+      "doMarker": false,
+      "id": 100611734,
+      "hero_pid": 346826648,
+      "name": "Fancy Teddy Bears",
+      "category_id": 4495,
+      "sub_sub_category_name": "Teddy Bears",
+      "min_catalog_price": 199,
+      "min_product_price": 199,
+      "description": "Fancy Teddy Bears",
+      "full_details": "Material: Cotton\nNet Quantity (N): 1\nAge: 1-2Years\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Fancy Teddy Bears*\nBrand: AANSHU TOYS\nMaterial: Cotton\nNet Quantity (N): 1\nAge: 1-2Years\n\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/100611734/cover/1/2/0c32dd7e71bd5245e2b9d900a9d516fe61e0b17d0be296fb6480af9d179e861123c1f5ab4bed7a7a38bc56f44c45a969850ae00379a1b469daabb6e2b65bfc70_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/100611734/collages/1/1/0c32dd7e71bd5245e2b9d900a9d516fe61e0b17d0be296fb6480af9d179e861123c1f5ab4bed7a7a38bc56f44c45a969850ae00379a1b469daabb6e2b65bfc70.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2023-10-06 16:26:28",
+      "created_iso": "2023-10-06T16:26:28+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.0",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 1559
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 346826648,
+          "url": "https://images.meesho.com/images/products/346826648/roe46_512.jpg"
+        }
+      ],
+      "activated": "2023-10-07 04:14:41",
+      "activated_iso": "2023-10-07T04:14:41+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹163 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 26
+          },
+          {
+            "type": "return_options",
+            "amount": 10
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/5qhp5k?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "Ruby_Traders 2 Feet Cream Cute And Soft Teddy For Girls, Teddy Day, Soft Toys For Kids, Wife, Husband, Boyfriend-Girlfriend, Birthday Gift, Wedding, Anniversary, Valentine day, Home Decoration and Gift For Couple Special Original Size with Neck Bow Soft Plush Fabric.",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "DL",
+      "affiliate_commission_text": "3.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "10% Commission",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/346826648/roe46_512.jpg"
+      ],
+      "product_id": "5qhp5k",
+      "slug": "rubytraders-2-feet-cream-cute-and-soft-teddy-for-girls-teddy-day-soft-toys-for-kids-wife-husband-boyfriend-girlfriend-birthday-gift-wedding-anniversary-valentine-day-home-decoration-and-gift-for-couple-special-original-size-with-neck-bow-soft-plush-fabric",
+      "original_slug": "rubytraders-2-feet-cream-cute-and-soft-teddy-for-girls-teddy-day-soft-toys-for-kids-wife-husband-boyfriend-girlfriend-birthday-gift-wedding-anniversary-valentine-day-home-decoration-and-gift-for-couple-special-original-size-with-neck-bow-soft-plush-fabric",
+      "isAdProduct": false,
+      "original_product_id": 346826648,
+      "catalogId": 100611734
+    },
+    {
+      "doMarker": false,
+      "id": 60015831,
+      "hero_pid": 197732590,
+      "name": "New Kids Money Banks",
+      "category_id": 2564,
+      "sub_sub_category_name": "Money Banks",
+      "min_catalog_price": 140,
+      "min_product_price": 140,
+      "description": "New Kids Money Banks",
+      "full_details": "Material: Wood\nType: Hut Shape Piggy Bank\nBattery Required: No:Not Available\nBattery Included: No:Not Available\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*New Kids Money Banks*\nMaterial: Wood\nType: Hut Shape Piggy Bank\nBattery Required: No\nRecommended Age: Above 4-6 Years\nNet Quantity (N): 1\n\nDispatch: 2 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/60015831/cover/1/2/8b17362c1c13329968d0c527e6a33dbfb2f877c64ee92b4783485ea9254290ae1f711f1b09f9c22f7930894db8d4dedae1193902f9e66183d56b06a31904a0ff_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/60015831/collages/1/1/8b17362c1c13329968d0c527e6a33dbfb2f877c64ee92b4783485ea9254290ae1f711f1b09f9c22f7930894db8d4dedae1193902f9e66183d56b06a31904a0ff.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2022-11-25 23:38:25",
+      "created_iso": "2022-11-25T23:38:25+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.1,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.1",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 2251
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 197732590,
+          "url": "https://images.meesho.com/images/products/197732590/azdor_512.jpg"
+        }
+      ],
+      "activated": "2022-11-26 12:05:48",
+      "activated_iso": "2022-11-26T12:05:48+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹119 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 20
+          },
+          {
+            "type": "return_options",
+            "amount": 1
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/39q3fy?utm_source=s",
+      "product_attributes": [
+        "No",
+        "Hut Shape Piggy Bank"
+      ],
+      "hero_product_name": "Alifer Shoppee Wooden Hut Shaped Wooden Money Box with Lock Piggy Bank Coin Box Children Gifts Wooden Piggy Bank | Money Bank | Gullak for Kids | Birthday Gift for Kids and Adults | Handmade Wooden Coin Box Holder | Money Box Coin Bank with Lock",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "UP",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/197732590/azdor_512.jpg"
+      ],
+      "product_id": "39q3fy",
+      "slug": "alifer-shoppee-wooden-hut-shaped-wooden-money-box-with-lock-piggy-bank-coin-box-children-gifts-wooden-piggy-bank-money-bank-gullak-for-kids-birthday-gift-for-kids-and-adults-handmade-wooden-coin-box-holder-money-box-coin-bank-with-lock",
+      "original_slug": "alifer-shoppee-wooden-hut-shaped-wooden-money-box-with-lock-piggy-bank-coin-box-children-gifts-wooden-piggy-bank-money-bank-gullak-for-kids-birthday-gift-for-kids-and-adults-handmade-wooden-coin-box-holder-money-box-coin-bank-with-lock",
+      "isAdProduct": false,
+      "original_product_id": 197732590,
+      "catalogId": 60015831
+    },
+    {
+      "doMarker": false,
+      "id": 116001398,
+      "hero_pid": 396375861,
+      "name": "Classy Stuffed animals",
+      "category_id": 4446,
+      "sub_sub_category_name": "Stuffed animals",
+      "min_catalog_price": 159,
+      "min_product_price": 159,
+      "description": "Classy Stuffed animals",
+      "full_details": "Brand: RSS SOFT TOYS\nColor: Multicolour\nMaterial: Variable (Product Dependent)\n\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Classy Stuffed animals*\nColor: Multicolour\nMaterial: Product Dependent\n\nDispatch: 0 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 6,
+      "image": "https://images.meesho.com/images/catalogs/116001398/cover/1/2/2c101a350c7e6239e2961c5031080d210f8d5643b901e9001dd73ec6d82cc0400d48596fe716a0ed9a35ebd260b56088897c144d39d63c2e1a47289c6cf53898_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/116001398/collages/1/1/2c101a350c7e6239e2961c5031080d210f8d5643b901e9001dd73ec6d82cc0400d48596fe716a0ed9a35ebd260b56088897c144d39d63c2e1a47289c6cf53898.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2024-03-11 19:20:13",
+      "created_iso": "2024-03-11T19:20:13+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": true,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.4",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 392
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 396375861,
+          "url": "https://images.meesho.com/images/products/396375861/iphhf_512.jpg"
+        },
+        {
+          "id": 396375862,
+          "url": "https://images.meesho.com/images/products/396375862/8miyc_512.jpg"
+        },
+        {
+          "id": 396375864,
+          "url": "https://images.meesho.com/images/products/396375864/rn6g9_512.jpg"
+        },
+        {
+          "id": 396375860,
+          "url": "https://images.meesho.com/images/products/396375860/q6bk9_512.jpg"
+        },
+        {
+          "id": 396375863,
+          "url": "https://images.meesho.com/images/products/396375863/kjwka_512.jpg"
+        },
+        {
+          "id": 396375865,
+          "url": "https://images.meesho.com/images/products/396375865/qyrrk_512.jpg"
+        }
+      ],
+      "activated": "2024-04-14 06:37:11",
+      "activated_iso": "2024-04-14T06:37:11+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹136 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 23
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/6jzpkl?utm_source=s",
+      "product_attributes": [
+        "Brand: RSS SOFT TOYS"
+      ],
+      "hero_product_name": "Reversible Fruit Bunny Stuffed Rabbit Soft Toys Easter Gifts Kids Gift 35 cm Hot Pink",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "DL",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/396375861/iphhf_512.jpg"
+      ],
+      "product_id": "6jzpkl",
+      "slug": "reversible-fruit-bunny-stuffed-rabbit-soft-toys-easter-gifts-kids-gift-35-cm-hot-pink",
+      "original_slug": "reversible-fruit-bunny-stuffed-rabbit-soft-toys-easter-gifts-kids-gift-35-cm-hot-pink",
+      "isAdProduct": false,
+      "original_product_id": 396375861,
+      "catalogId": 116001398
+    },
+    {
+      "doMarker": false,
+      "id": 161178240,
+      "hero_pid": 495554976,
+      "name": "Expressive Gifting Mugs",
+      "category_id": 3111,
+      "sub_sub_category_name": "Gifting Mugs",
+      "min_catalog_price": 152,
+      "min_product_price": 152,
+      "description": "Expressive Gifting Mugs",
+      "full_details": "Material: Ceramic\nProduct Breadth: 10 cm\nProduct Height: 10 cm\nProduct Length: 10 cm\nNet Quantity (N): 1\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Expressive Gifting Mugs*\nMaterial: Ceramic\nProduct Breadth: 10 cm\nProduct Height: 10 cm\nProduct Length: 10 cm\nNet Quantity (N): 1\nDispatch: 1 Day\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/161178240/cover/1/2/f3fea182a8347b9a707d2bd299a97ab91e883e36f5fa45be7844add1a1509dce720be2f268467ffb41b36c7731e7a7de6cb08aefc13acb53dd6f21eedbcb73af_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/161178240/collages/1/1/f3fea182a8347b9a707d2bd299a97ab91e883e36f5fa45be7844add1a1509dce720be2f268467ffb41b36c7731e7a7de6cb08aefc13acb53dd6f21eedbcb73af.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2025-02-12 20:16:57",
+      "created_iso": "2025-02-12T20:16:57+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.5,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.5",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 756
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 495554976,
+          "url": "https://images.meesho.com/images/products/495554976/gjhjh_512.jpg"
+        }
+      ],
+      "activated": "2025-02-13 11:32:16",
+      "activated_iso": "2025-02-13T11:32:16+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹128 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 19
+          },
+          {
+            "type": "return_options",
+            "amount": 5
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/871go0?utm_source=s",
+      "product_attributes": [
+        "Material: Ceramic",
+        "Ideal For: Friend"
+      ],
+      "hero_product_name": "Happy birthday gift, Gifting Coffee mug For birthday For Best friends, Brother, Sister, daughter, Son, papa, mummy ,Bhaiya, bhabhi, Coffee mug Cup 350ML under 200",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "UP",
+      "affiliate_commission_text": "10.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/495554976/gjhjh_512.jpg"
+      ],
+      "product_id": "871go0",
+      "slug": "happy-birthday-gift-gifting-coffee-mug-for-birthday-for-best-friends-brother-sister-daughter-son-papa-mummy-bhaiya-bhabhi-coffee-mug-cup-350ml-under-200",
+      "original_slug": "happy-birthday-gift-gifting-coffee-mug-for-birthday-for-best-friends-brother-sister-daughter-son-papa-mummy-bhaiya-bhabhi-coffee-mug-cup-350ml-under-200",
+      "isAdProduct": false,
+      "original_product_id": 495554976,
+      "catalogId": 161178240
+    },
+    {
+      "doMarker": false,
+      "id": 459269672,
+      "hero_pid": 900382195,
+      "name": "Check out this trending catalog",
+      "category_id": 1268,
+      "sub_sub_category_name": "Gifts & Mugs",
+      "min_catalog_price": 196,
+      "min_product_price": 196,
+      "description": "Check out this trending catalog",
+      "full_details": "Check out this trending catalog",
+      "share_text": "Check out this trending catalog\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/459269672/cover/1/2/98d130194c3d46f50ea19bb42acb9b5b7ee8886f356b01078b9dc8e6e68e88ebd631ee07dd4533dc6124b42e801cdd41d212653fe7d73cbb57c645c9be8d86aa_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/459269672/collages/1/1/98d130194c3d46f50ea19bb42acb9b5b7ee8886f356b01078b9dc8e6e68e88ebd631ee07dd4533dc6124b42e801cdd41d212653fe7d73cbb57c645c9be8d86aa.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-04-13 15:01:24",
+      "created_iso": "2026-04-13T15:01:24+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.0",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 99
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "tags": [
+        {
+          "name": "NEXT DAY DISPATCH"
+        }
+      ],
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "value_prop_tag": {
+        "name": "NEXT DAY DISPATCH"
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 900382195,
+          "url": "https://images.meesho.com/images/products/900382195/mdrpp_512.jpg"
+        }
+      ],
+      "activated": "2026-04-13 15:02:15",
+      "activated_iso": "2026-04-13T15:02:15+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹159 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 25
+          },
+          {
+            "type": "return_options",
+            "amount": 12
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/ew2bcj?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "Cute Panda Jewellery Combo for Girls | Necklace Bracelet Earrings Set | Gift Hamper | Birthday Special",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "MH",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/900382195/mdrpp_512.jpg"
+      ],
+      "product_id": "ew2bcj",
+      "slug": "cute-panda-jewellery-combo-for-girls-necklace-bracelet-earrings-set-gift-hamper-birthday-special",
+      "original_slug": "cute-panda-jewellery-combo-for-girls-necklace-bracelet-earrings-set-gift-hamper-birthday-special",
+      "isAdProduct": false,
+      "original_product_id": 900382195,
+      "catalogId": 459269672
+    },
+    {
+      "doMarker": false,
+      "id": 629854075,
+      "hero_pid": 1178673191,
+      "name": "Celebrating Warmth Gifting Mugs",
+      "category_id": 3111,
+      "sub_sub_category_name": "Gifting Mugs",
+      "min_catalog_price": 152,
+      "min_product_price": 152,
+      "description": "Celebrating Warmth Gifting Mugs",
+      "full_details": "Material: Ceramic\nProduct Breadth: 7 cm\nProduct Height: 7 cm\nProduct Length: 7 cm\nNet Quantity (N): 1\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Celebrating Warmth Gifting Mugs*\nMaterial: Ceramic\nProduct Breadth: 7 cm\nProduct Height: 7 cm\nProduct Length: 7 cm\nNet Quantity (N): 1\nDispatch: 2 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/629854075/cover/1/2/ed6ef9df786cc0ca9a10362dea6d18bb25996b008bdfe8a13e5accec483383a718501be5dfae54477d915477dda92c6b9ce59837d083edf9c3719aa4156b6a67_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/629854075/collages/1/1/ed6ef9df786cc0ca9a10362dea6d18bb25996b008bdfe8a13e5accec483383a718501be5dfae54477d915477dda92c6b9ce59837d083edf9c3719aa4156b6a67.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-12-01 16:49:22",
+      "created_iso": "2026-12-01T16:49:22+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "supplier_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.4,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.4",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 4186
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "tags": [
+        {
+          "name": "NEXT DAY DISPATCH"
+        }
+      ],
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "regional_algo::reg_relv4_head_v12",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "value_prop_tag": {
+        "name": "NEXT DAY DISPATCH"
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 1178673191,
+          "url": "https://images.meesho.com/images/products/1178673191/nbw3q_512.jpg"
+        }
+      ],
+      "activated": "2026-12-01 16:55:09",
+      "activated_iso": "2026-12-01T16:55:09+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹132 with 1 Special Offer",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 20
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/jhr21z?utm_source=s",
+      "product_attributes": [
+        "Material: Ceramic",
+        "Ideal For: Wife/ Girlfriend"
+      ],
+      "hero_product_name": "Birthday Princess Coffee Mug | Microwave & Dishwasher Safe Ceramic Tea Cup | Perfect for Latte, Americano, Cappuccinos, Tea Bag & Beverages",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "DL",
+      "affiliate_commission_text": "1.00% Commission",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/1178673191/nbw3q_512.jpg"
+      ],
+      "product_id": "jhr21z",
+      "slug": "birthday-princess-coffee-mug-microwave-dishwasher-safe-ceramic-tea-cup-perfect-for-latte-americano-cappuccinos-tea-bag-beverages",
+      "original_slug": "birthday-princess-coffee-mug-microwave-dishwasher-safe-ceramic-tea-cup-perfect-for-latte-americano-cappuccinos-tea-bag-beverages",
+      "isAdProduct": false,
+      "original_product_id": 1178673191,
+      "catalogId": 629854075
+    },
+    {
+      "doMarker": false,
+      "id": 19403258,
+      "hero_pid": 70997198,
+      "name": "Classy Kids Pretend Play Sets",
+      "category_id": 2550,
+      "sub_sub_category_name": "Pretend Play Sets",
+      "min_catalog_price": 249,
+      "min_product_price": 249,
+      "description": "Classy Kids Pretend Play Sets",
+      "full_details": "Material: Plastic\nType: Cooking Kit\n\nDispatch: 2-3 Days",
+      "share_text": "Catalog Name:*Classy Kids Pretend Play Sets*\nMaterial: Plastic\nType: Cooking Kit\nRecommended Age: 2-4 Years\n\nDispatch: 0 Days\nEasy Returns Available In Case Of Any Issue\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/19403258/cover/1/2/5df5a7063bdc8bbb2d7043b94f1d5e58cb5859abacc3d8d0efe35a9c60abafd34e4b7c48031b2535ea5912448bc12c7d6460ecea586933aec83f6e2876c47915_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/19403258/collages/1/1/5df5a7063bdc8bbb2d7043b94f1d5e58cb5859abacc3d8d0efe35a9c60abafd34e4b7c48031b2535ea5912448bc12c7d6460ecea586933aec83f6e2876c47915.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2022-01-10 01:47:01",
+      "created_iso": "2022-01-10T01:47:01+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.1,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.1",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 6469
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "async_lexical_algo::gst",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 70997198,
+          "url": "https://images.meesho.com/images/products/70997198/d4xnb_512.jpg"
+        }
+      ],
+      "activated": "2022-01-10 14:01:11",
+      "activated_iso": "2022-01-10T14:01:11+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹219 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 28
+          },
+          {
+            "type": "return_options",
+            "amount": 2
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/169pse?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "Play set Miniature kitchen play set for kids cooking and Tools and Accessories Educational pretend play toy for kids and girls with BOYS AND BIRTHDAY GIFT",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "MH",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/70997198/d4xnb_512.jpg"
+      ],
+      "product_id": "169pse",
+      "slug": "play-set-miniature-kitchen-play-set-for-kids-cooking-and-tools-and-accessories-educational-pretend-play-toy-for-kids-and-girls-with-boys-and-birthday-gift",
+      "original_slug": "play-set-miniature-kitchen-play-set-for-kids-cooking-and-tools-and-accessories-educational-pretend-play-toy-for-kids-and-girls-with-boys-and-birthday-gift",
+      "isAdProduct": false,
+      "original_product_id": 70997198,
+      "catalogId": 19403258
+    },
+    {
+      "doMarker": false,
+      "id": 618815979,
+      "hero_pid": 1159976576,
+      "name": "Check out this trending catalog",
+      "category_id": 1268,
+      "sub_sub_category_name": "Gifts & Mugs",
+      "min_catalog_price": 339,
+      "min_product_price": 339,
+      "description": "Check out this trending catalog",
+      "full_details": "Check out this trending catalog",
+      "share_text": "Check out this trending catalog\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 6,
+      "image": "https://images.meesho.com/images/catalogs/618815979/cover/1/2/590d8ee4883dd96876270c0d9e11255a6c704c6b615644beb698a2fed76b5c424457db872b0fb54f26e8b3d4599d1e5c88d4cf468f0455f565ad176f2a7780e4_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/618815979/collages/1/1/590d8ee4883dd96876270c0d9e11255a6c704c6b615644beb698a2fed76b5c424457db872b0fb54f26e8b3d4599d1e5c88d4cf468f0455f565ad176f2a7780e4.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-11-18 14:22:43",
+      "created_iso": "2026-11-18T14:22:43+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "supplier_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.3,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.3",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 2451
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 1159976576,
+          "url": "https://images.meesho.com/images/products/1159976576/b8glf_512.jpg"
+        },
+        {
+          "id": 1159976577,
+          "url": "https://images.meesho.com/images/products/1159976577/cmfmr_512.jpg"
+        },
+        {
+          "id": 1159976581,
+          "url": "https://images.meesho.com/images/products/1159976581/aa1uk_512.jpg"
+        },
+        {
+          "id": 1159976580,
+          "url": "https://images.meesho.com/images/products/1159976580/0zbip_512.jpg"
+        },
+        {
+          "id": 1159976578,
+          "url": "https://images.meesho.com/images/products/1159976578/0z7np_512.jpg"
+        },
+        {
+          "id": 1159976579,
+          "url": "https://images.meesho.com/images/products/1159976579/zhwxf_512.jpg"
+        }
+      ],
+      "activated": "2026-11-18 14:23:11",
+      "activated_iso": "2026-11-18T14:23:11+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹304 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 31
+          },
+          {
+            "type": "return_options",
+            "amount": 4
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/j6mbnk?utm_source=s",
+      "product_attributes": [],
+      "hero_product_name": "priyank Sales",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "RJ",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/1159976576/b8glf_512.jpg"
+      ],
+      "product_id": "j6mbnk",
+      "slug": "priyank-sales",
+      "original_slug": "priyank-sales",
+      "isAdProduct": false,
+      "original_product_id": 1159976576,
+      "catalogId": 618815979
+    },
+    {
+      "doMarker": false,
+      "id": 632299715,
+      "hero_pid": 1183090173,
+      "name": "Expressive Gifting Mugs",
+      "category_id": 3111,
+      "sub_sub_category_name": "Gifting Mugs",
+      "min_catalog_price": 159,
+      "min_product_price": 159,
+      "description": "Expressive Gifting Mugs",
+      "full_details": "Material: Ceramic\nProduct Breadth: 4 cm\nProduct Height: 4 cm\nProduct Length: 4 cm\nNet Quantity (N): 1\nDispatch: 2-2 Days",
+      "share_text": "Catalog Name:*Expressive Gifting Mugs*\nMaterial: Ceramic\nProduct Breadth: 4 cm\nProduct Height: 4 cm\nProduct Length: 4 cm\nNet Quantity (N): 1\nDispatch: 2 Days\n\n*Proof of Safe Delivery! Click to know on Safety Standards of Delivery Partners- https://ltl.sh/y_nZrAV3",
+      "hot": false,
+      "type": "catalog",
+      "pre_booking": false,
+      "priority": 0,
+      "num_suppliers": 0,
+      "num_designs": 1,
+      "image": "https://images.meesho.com/images/catalogs/632299715/cover/1/2/e7f4153e6b49537c9c102b986757b9fb019d6e94a6a2a4778f49654a3d745ad34e85c4c86ee160330f0d896854ac00935109c02b0f43399111baf0e4400c8cfd_512.jpg",
+      "collage_image": "https://images.meesho.com/images/catalogs/632299715/collages/1/1/e7f4153e6b49537c9c102b986757b9fb019d6e94a6a2a4778f49654a3d745ad34e85c4c86ee160330f0d896854ac00935109c02b0f43399111baf0e4400c8cfd.jpg",
+      "image_aspect_ratio": 1.77,
+      "collage_image_aspect_ratio": 1.48,
+      "created": "2026-12-03 21:52:55",
+      "created_iso": "2026-12-03T21:52:55+0530",
+      "valid": true,
+      "trend": "",
+      "popular": false,
+      "has_mrp": true,
+      "is_added_to_wishlist": false,
+      "assured_details": {
+        "is_assured": false,
+        "message": "Best quality products from trusted suppliers."
+      },
+      "mall_verified": false,
+      "story_images": [],
+      "catalog_reviews_summary": {
+        "rating_count_map": {},
+        "average_rating": 4.8,
+        "absolute_average_rating": 0,
+        "average_rating_str": "4.8",
+        "rating_scale": 5,
+        "review_count": 0,
+        "rating_count": 5
+      },
+      "shipping": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "shipping_2": {
+        "charges": 0,
+        "discount": 0,
+        "show_shipping_charges": false,
+        "show_free_delivery": false,
+        "is_express_delivery": false
+      },
+      "app_event_data": {
+        "competitive_pricing": null,
+        "price_metadata": "",
+        "candidate_metadata": {
+          "sub_source": "vss_algo::13_du_enc",
+          "source": "real_time_ds_rank"
+        }
+      },
+      "has_same_price_products": true,
+      "product_images": [
+        {
+          "id": 1183090173,
+          "url": "https://images.meesho.com/images/products/1183090173/sgvid_512.jpg"
+        }
+      ],
+      "activated": "2026-12-03 21:53:30",
+      "activated_iso": "2026-12-03T21:53:30+0530",
+      "num_shares": "0 Shares",
+      "margin": {
+        "enabled": false
+      },
+      "price_type_id": "premium_return_price",
+      "tracking": {
+        "id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+        "feed_source": "real_time_ds_rank",
+        "is_product_result": false
+      },
+      "special_offers": {
+        "display_text": "₹137 with 2 Special Offers",
+        "offers": [
+          {
+            "type": "cod_unbundling",
+            "amount": 21
+          },
+          {
+            "type": "return_options",
+            "amount": 1
+          }
+        ]
+      },
+      "trends": [],
+      "consumer_share_text": "Hey, check out this product on Meesho!\r\n\r\nGet upto 25% OFF on your first order. Also grab extra 25% on new products every 3 hours!\r\n\nhttps://www.meesho.com/s/p/jkdq7x?utm_source=s",
+      "product_attributes": [
+        "Material: Ceramic",
+        "Ideal For: Sister"
+      ],
+      "hero_product_name": "Gireeshm Coffee Mug Happy Birthday Coffee Mug Princess are born in December Printed Coffee Mug Birthday Gift for Sister, Gift for Friend Birthday, Gift for Her, Girlfriend, Wife, Gifting Coffee Mug Ceramic Cup 325ml White Best Birtdhay Gift",
+      "high_asp_enabled": false,
+      "gst_type": "GSTIN",
+      "state_code": "RJ",
+      "affiliate_commission_text": "",
+      "is_reelz_offer": false,
+      "is_do_marker": false,
+      "lc_commission_text": "",
+      "sale_marker": {
+        "enabled": false
+      },
+      "combo_offer": {
+        "enabled": false,
+        "pre_buzz": {
+          "enabled": false
+        }
+      },
+      "lowest_price_marker": {
+        "enabled": false
+      },
+      "flash_marker": {
+        "enabled": false
+      },
+      "catalog_traits": [],
+      "images": [
+        "https://images.meesho.com/images/products/1183090173/sgvid_512.jpg"
+      ],
+      "product_id": "jkdq7x",
+      "slug": "gireeshm-coffee-mug-happy-birthday-coffee-mug-princess-are-born-in-december-printed-coffee-mug-birthday-gift-for-sister-gift-for-friend-birthday-gift-for-her-girlfriend-wife-gifting-coffee-mug-ceramic-cup-325ml-white-best-birtdhay-gift",
+      "original_slug": "gireeshm-coffee-mug-happy-birthday-coffee-mug-princess-are-born-in-december-printed-coffee-mug-birthday-gift-for-sister-gift-for-friend-birthday-gift-for-her-girlfriend-wife-gifting-coffee-mug-ceramic-cup-325ml-white-best-birtdhay-gift",
+      "isAdProduct": false,
+      "original_product_id": 1183090173,
+      "catalogId": 632299715
+    }
+  ],
+  "widget_groups": [],
+  "header_widget_groups": [],
+  "user_data": {},
+  "cursor": "eyJwYWdlQ3Vyc29ycyI6eyJjYXRhbG9nIjp7Im9yZ2FuaWMiOnsiY3Vyc29yIjoiZXlKemRDSTZNakVzSW01dlpHVmZZM1Z5YzI5eWN5STZleUpzTVY5allXTm9aVjluWlhRNk1TSTZJbVY1U25aYWJWcDZXbGhSYVU5cWEzcE1RMHB2V1ZoT1ptSnRWalJrUTBrMlpFaEtNVnBZTUQwaUxDSnZibXhwYm1WZlkyZGZZMjl1Ym1WamRHOXlPakVpT2lKbGVVcHFXakU1YW1SWVNucGlNMGxwVDJsS2JHVlZjSEZYYWtVMVpGWnNXRTFYZUVwaGJUbHdXVEl4VjJKdFJsaFBXRlphVmpOb2JWZFdaRFJpYlVvMVUxaE9TbUpWTlhWWFJFNWhZa2RPZFZSdVFtbE5hbEp3VkRKc1MyVldjRmhhUjFwcVlsWmFlbHBIY0ZOYWJVWklWbTFvWVZKcWEzbFVWbEpLWVZWNFJGTnRjR0ZOVkd3MldrVk9TazVyTVRaVlZFNU5VVEJ3Y1ZkcVJUVmhiVkpaVTI1d2FVMHdiSEJVTW14S1lWZGFVbEJVTUdsTVEwcHZXVmhPWm1KdFZqUmtRMGsyWkVoS01WcFlNRDBpTENKd2FYQmxiR2x1WlY5c2IyZG5aWElpT2lKbGVVcHdZbmxKTmsxVVZYZE5TREE5SW4wc0ltUmhaMTlqZFhKemIzSnpJanBiZXlKa1lXZGZibUZ0WlNJNkltOXlaMkZ1YVdOZmFHVmhaRjl3Y21Wd1lXbGtYM0poYm10bGNsOXpZMkZzWlhWd1gzWXpYM0JwY0dWc2FXNWxJaXdpZG1GeWFXRnVkRjlwWkNJNk1IMWRMQ0p3YVhCbGJHbHVaU0k2ZEhKMVpYMD0iLCJoYXNOZXh0Q2F0YWxvZyI6dHJ1ZSwibGFzdFNsb3QiOjIwLCJmZWVkX2lvcF9pZCI6IlFTOjE6NjgyYmU4NWItNDkwZi00NmJkLWJmN2UtMDYzMWJhYzljY2I4In19fSwicmVfbWV0YSI6eyJ0ZXh0X3NlYXJjaCI6eyJmZWVkQ29udGV4dCI6ImRlZmF1bHQiLCJpbnB1dENvbnRleHQiOiJ0ZXh0X3NlYXJjaF9oZWFkIiwiaXNGaWx0ZXJNdXRhdGlvbkVuYWJsZWQiOnRydWUsInF1bFJlc3BvbnNlIjoiMl9fS0xVdi9XUzJEdTBhQURMMmp5RlFaNndBU01PYkNESEs3WkdwVVVON05qb3pNellKSmN3QWxvM0I2NnFxR2dJUng3YUlkSTd1UFpHaGFuT2haSnVMWUtaaVh4dERlbXk5a3RrMVdwSkQ2VWxyMDBIcENJRnF0RG5TbFhzdDExN1AyRXBGb3JuZ2tFRWJiWkpGVHlnY3h4VXBIQWVrMForZWNQMDg2NmlvK2FJa2VrWVJTSmdsVVJZRlFXWmJnblQ0NUVKKzN2WHBMT2Vob1pSN0tKM2JoQXF4M05xNmRpQkw1cGJiaE5mRDkzUitEcVRpTnFHQ0hPYzFpcUltVHJreUhrcGZEcVV6YXdpWjRFRjIxeWk2OG9ReVhiSGtPa3F1TmVCTmwyMUdoc3BwN1JvMWo2d0hybWMyMjNKOVF6cDhDTldXV2N2NDNrSEc5dzdYcUxuQk1NajFpVklnSU5jVGtFTGhPSzVmQ0F1aURqTmVtd3NvUnNJc2k1SmNqeVRNOVFpU1hNOGNDWFA5Y2pEWEN5VE05Y3FTWEw4UWt1dVRoTG5lV0pJYjBpTTNmQW1XdTlSaHhrUHBrR1ZyeEtGMHhuS3haS1lPNEV1dzNIV05JaWc5c3NhTlVJelpiTXVBcjYxTmw1NDRySkx6Y1gxdFhrQU01TGkrc0NnQ3h3M3BrYlhpTnFHQzBxVmo2ZHE5am00ZkE0NEtCa0dnWUJoSzRXQ09nOEFvQVVicnd4NGVmSlN6Rm5GZEk2NkdZUnpwckQxRlpLaVFxcjNEV1l2b3JFVnpWSnh5UHE3VnM0NGk2ZTUxaEV5Z25wejc4RnFyMmxwYy8zU1d5NXE1WGVwNVVyVzFPSlR1WHN2RkVMNmxXdU1uSGtwUHVCNVlDK1cxaVk1MGhtOUZkU0FiYm11bm83TXc0UlJqNXZZeDRFT0c5TWdOZVM2dUhOc2kwaG5MMkcxZ2JUdW8yTExkUnNlUXRWYXN0cTRURGQvMUV0RUpnSU5sQ2duN0FCQlpEeno5QVBKY0tNYXgyenJ3dVVNQmJpQlFJaUJFVmcxKzZRVUUzZ2VJWUlualdaVHErcnlicWd3ZzhpR2lubEkrSEEvakM3aHg0QUc3bWVGZERXQTRRUGxnRUVzUmhNSUM2SHVnUmcvdStEZ2lOMGtLT0dFUWh0Ync4QUdGSy9Zd1E5cWdyd3dzUnZnMUVSVDVDQVRPQVJsMXdBblhtZ04rSTd0YURUa20rMmFEUldLN1JaV3VvbUZlVm11UjR2SXBjVXFBZlI3WnNEOGI2NGZoZVJtWGc3QTZNRGtsVUlqNVVQd2hMeTQ5cnd5QTZMQ1hBbGcrek5XcGkwYzhHM0R5R1dYeHB0RTR6L3JaWWtRTUFlUHFNMFRiRVF6RE1CZ0RMVUh5c2V5ekExSkFUMXhGOEZCTnlFdmpqMFFDWXRPRFJrVHhqVERURzdQdmNlK2c0QUxiTUpBNWcyNEdIVzZCbHgxRDVzU2FrV0h5b21rYmxjdmV2Z1Q4NmFCSXc5cmhZaWtmdW4xeVNScUdBbzNWWVdRPSIsInNlYXJjaFNlc3Npb25JZCI6ImN0eF8xX3VpZF8tMV90eHRfLTFfdF8xNzk3NTgxNDQyMzI3In19LCJzZXNzaW9uX2lkIjoiY3R4XzFfdWlkXy0xX3R4dF8tMV90XzE3OTc1ODE0NDIzMjciLCJzZl9yb3V0ZV90eXBlIjoiZmEiLCJzZl9pc19jaXRhZGVsX2Zsb3ciOnRydWUsInNmX2ZlZWRfdHlwZSI6InRleHRfc2VhcmNoIiwic2Zfc2VhcmNoX2lkIjoiUVM6MTo2ODJiZTg1Yi00OTBmLTQ2YmQtYmY3ZS0wNjMxYmFjOWNjYjgifQ==",
+  "search_session_id": "ctx_1_uid_-1_txt_-1_t_1797581442327",
+  "search_id": "QS:1:682be85b-490f-46bd-bf7e-0631bac9ccb8",
+  "corrected_search_term": "children birthday gift",
+  "tracking": {},
+  "count": 20,
+  "disable_filters": false,
+  "feed_metadata": {
+    "context": {
+      "corrected_search_term": "children birthday gift"
+    },
+    "real_estate": "TEXT_SEARCH"
+  },
+  "mall_tag_disabled": false,
+  "enhanced_plp_enabled": false,
+  "enable_three_column_layout": false
+}

@@ -1,0 +1,811 @@
+/* =====================================================
+   SHOPPING BUDDY - MAIN APPLICATION
+===================================================== */
+
+.app-shell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--background);
+}
+
+/* =====================================================
+   TITLEBAR
+===================================================== */
+
+.titlebar {
+  height: 58px;
+  min-height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  background: #0e1520;
+  border-bottom: 1px solid var(--border);
+  -webkit-app-region: drag;
+}
+
+.titlebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.brand-icon {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(54, 197, 232, 0.2);
+  border-radius: 9px;
+}
+
+.brand-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.brand-name {
+  color: var(--text-primary);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.brand-version {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 1px;
+}
+
+.titlebar-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 0.8px;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--success);
+  box-shadow: 0 0 8px rgba(53, 201, 138, 0.4);
+}
+
+/* MACOS WINDOW CONTROLS */
+
+.window-controls.mac-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 100%;
+  padding: 0 4px;
+  -webkit-app-region: no-drag;
+}
+
+.mac-control {
+  width: 13px;
+  height: 13px;
+  min-width: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 50%;
+  transition: filter 0.15s ease;
+  -webkit-app-region: no-drag;
+}
+
+.mac-control.close {
+  background: #ff5f57;
+}
+
+.mac-control.minimize {
+  background: #ffbd2e;
+}
+
+.mac-control.maximize {
+  background: #28c840;
+}
+
+.mac-control:hover {
+  filter: brightness(1.15);
+}
+
+.mac-control:active {
+  filter: brightness(0.9);
+}
+
+.mac-control svg {
+  opacity: 0;
+  color: rgba(0, 0, 0, 0.7);
+  stroke-width: 2.5;
+}
+
+.mac-controls:hover .mac-control svg {
+  opacity: 1;
+}
+
+/* =====================================================
+   MAIN WORKSPACE GRID
+===================================================== */
+
+.workspace {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns:
+    minmax(220px, 0.9fr) minmax(400px, 1.8fr) minmax(250px, 1fr);
+  gap: 12px;
+  padding: 12px;
+  overflow: hidden;
+}
+
+.left-column,
+.center-column,
+.right-column {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.left-column {
+  flex: 1;
+}
+
+.center-column {
+  flex: 1;
+}
+
+.right-column {
+  flex: 1;
+}
+
+/* =====================================================
+   COMMON PANEL STYLING
+===================================================== */
+
+.panel {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.panel-header {
+  height: 46px;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 14px;
+  background: var(--panel-header);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.panel-title {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-primary);
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.panel-title svg {
+  color: var(--accent);
+}
+
+.panel-index {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.panel-content {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+}
+
+/* =====================================================
+   LEFT COLUMN - CONVERSATION
+===================================================== */
+
+.conversation-panel {
+  flex: 1.4;
+}
+
+.conversation-content {
+  display: flex;
+  flex-direction: column;
+  gap: 19px;
+  padding: 15px 12px;
+}
+
+.conversation-message {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+}
+
+.message-avatar {
+  width: 27px;
+  height: 27px;
+  min-width: 27px;
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(54, 197, 232, 0.15);
+  border-radius: 7px;
+}
+
+.message-body {
+  min-width: 0;
+  padding: 10px;
+  background: #172333;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+
+.message-author {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-size: 9px;
+  font-weight: 600;
+}
+
+.message-body p {
+  color: #c5d0de;
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+.user-message {
+  justify-content: flex-end;
+}
+
+.user-message .message-body {
+  max-width: 90%;
+  background: rgba(54, 197, 232, 0.08);
+  border-color: rgba(54, 197, 232, 0.13);
+}
+
+.user-message .message-author {
+  color: var(--violet);
+  text-align: right;
+}
+
+.typing-indicator {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding-left: 37px;
+}
+
+.typing-indicator span {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--accent);
+  opacity: 0.7;
+}
+
+.typing-indicator small {
+  margin-left: 6px;
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+/* =====================================================
+   LEFT COLUMN - SYSTEM ACTIVITY
+===================================================== */
+
+.activity-panel {
+  flex: 0.8;
+}
+
+.activity-live {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--success);
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.activity-live .status-dot {
+  width: 6px;
+  height: 6px;
+}
+
+.activity-content {
+  padding: 14px;
+}
+
+.activity-item {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding-bottom: 16px;
+}
+
+.activity-item:not(:last-child)::after {
+  position: absolute;
+  top: 11px;
+  left: 3px;
+  width: 1px;
+  height: calc(100% - 10px);
+  content: '';
+  background: #29394d;
+}
+
+.activity-marker {
+  position: relative;
+  z-index: 1;
+  width: 7px;
+  height: 7px;
+  min-width: 7px;
+  margin-top: 4px;
+  border-radius: 50%;
+  background: var(--text-muted);
+}
+
+.activity-item.completed .activity-marker {
+  background: var(--success);
+}
+
+.activity-item.running .activity-marker {
+  background: var(--accent);
+  box-shadow: 0 0 7px rgba(54, 197, 232, 0.5);
+}
+
+.activity-item div {
+  flex: 1;
+  min-width: 0;
+}
+
+.activity-item p {
+  color: var(--text-primary);
+  font-size: 10px;
+  font-weight: 500;
+}
+
+.activity-item small {
+  display: block;
+  margin-top: 4px;
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+.activity-time {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+/* =====================================================
+   CENTER COLUMN - PRODUCT DISCOVERY
+===================================================== */
+
+.discovery-panel {
+  flex: 1;
+}
+
+.panel-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.result-count {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 8px;
+  letter-spacing: 0.4px;
+}
+
+.icon-action {
+  width: 27px;
+  height: 27px;
+  display: grid;
+  place-items: center;
+  color: var(--text-secondary);
+  background: transparent;
+  border-radius: 6px;
+}
+
+.icon-action:hover {
+  background: var(--panel-hover);
+  color: var(--accent);
+}
+
+/* PLATFORM TABS */
+
+.platform-tabs {
+  height: 42px;
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0 13px;
+  border-bottom: 1px solid var(--border-subtle);
+  overflow-x: auto;
+}
+
+.platform-tab {
+  height: 27px;
+  padding: 0 11px;
+  border-radius: 5px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.platform-tab:hover {
+  color: var(--text-primary);
+  background: var(--panel-hover);
+}
+
+.platform-tab.active {
+  color: var(--accent);
+  background: var(--accent-soft);
+}
+
+/* PRODUCT CONTENT */
+
+.product-content {
+  display: grid;
+  place-items: center;
+  padding: 25px;
+}
+
+.discovery-placeholder,
+.inspector-placeholder,
+.comparison-placeholder {
+  max-width: 260px;
+  text-align: center;
+}
+
+.discovery-icon,
+.inspector-icon {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 17px;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid rgba(54, 197, 232, 0.15);
+  border-radius: 15px;
+}
+
+.discovery-placeholder h3,
+.inspector-placeholder h3,
+.comparison-placeholder h3 {
+  margin-bottom: 8px;
+  color: var(--text-primary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.discovery-placeholder p,
+.inspector-placeholder p,
+.comparison-placeholder p {
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* =====================================================
+   RIGHT COLUMN - PRODUCT INSPECTOR
+===================================================== */
+
+.inspector-panel {
+  flex: 1.2;
+}
+
+.inspector-content {
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+
+.inspector-icon {
+  width: 54px;
+  height: 54px;
+  color: var(--violet);
+  background: rgba(155, 138, 251, 0.08);
+  border-color: rgba(155, 138, 251, 0.15);
+}
+
+/* =====================================================
+   RIGHT COLUMN - COMPARISON
+===================================================== */
+
+.comparison-panel {
+  flex: 0.8;
+}
+
+.comparison-content {
+  display: grid;
+  place-items: center;
+  padding: 15px;
+}
+
+.comparison-placeholder>svg {
+  margin-bottom: 13px;
+  color: var(--violet);
+}
+
+/* =====================================================
+   BOTTOM CHAT INPUT
+===================================================== */
+
+.chat-footer {
+  min-height: 85px;
+  padding: 10px 20px 9px;
+  background: #0e1520;
+  border-top: 1px solid var(--border);
+}
+
+.chat-input-wrapper {
+  height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 8px 0 13px;
+  background: #131e2c;
+  border: 1px solid #2c4057;
+  border-radius: 8px;
+  transition: border-color 0.15s ease;
+}
+
+.chat-input-wrapper:focus-within {
+  border-color: var(--accent);
+}
+
+.chat-input-icon {
+  display: grid;
+  place-items: center;
+  color: var(--accent);
+}
+
+.chat-input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 11px;
+}
+
+.chat-input-wrapper input::placeholder {
+  color: #65758a;
+}
+
+.chat-attach {
+  width: 29px;
+  height: 29px;
+  display: grid;
+  place-items: center;
+  color: var(--text-secondary);
+  background: transparent;
+  border-radius: 6px;
+}
+
+.chat-attach:hover {
+  background: var(--panel-hover);
+}
+
+.send-button {
+  width: 31px;
+  height: 31px;
+  display: grid;
+  place-items: center;
+  color: #07131a;
+  background: var(--accent);
+  border-radius: 6px;
+  transition: filter 0.15s ease;
+}
+
+.send-button:hover {
+  filter: brightness(1.12);
+}
+
+.chat-footer-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 7px 3px 0;
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 8px;
+}
+
+.chat-footer-info span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.chat-footer-info svg {
+  color: var(--accent);
+}
+
+/* =====================================================
+   RESPONSIVE ADJUSTMENTS
+===================================================== */
+
+@media (max-width: 1150px) {
+  .workspace {
+    grid-template-columns:
+      minmax(190px, 0.9fr) minmax(330px, 1.6fr) minmax(210px, 0.95fr);
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .left-column,
+  .center-column,
+  .right-column {
+    gap: 8px;
+  }
+
+  .panel-header {
+    padding: 0 10px;
+  }
+
+  .panel-title {
+    font-size: 10px;
+  }
+}
+
+/* ================================
+   DARK THEME INPUT & BUTTON FIX
+================================ */
+
+.chat-footer {
+  background: var(--background-secondary);
+  border-top: 1px solid var(--border);
+  padding: 12px 18px;
+}
+
+.chat-input-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 5px 7px 5px 14px;
+}
+
+.chat-input-wrapper:focus-within {
+  border-color: var(--accent);
+}
+
+.chat-input-wrapper input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.chat-input-wrapper input::placeholder {
+  color: var(--text-muted);
+}
+
+.chat-send-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  background: var(--accent);
+  color: #0b1018;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.chat-send-button:hover {
+  background: #64d7f2;
+}
+
+.chat-footer-hint {
+  display: block;
+  margin-top: 7px;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+/* Window controls */
+
+.window-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.window-control {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border-radius: 50%;
+  transition: filter 0.2s;
+}
+
+.window-control.close {
+  background: #ff5f57;
+  color: #681d19;
+}
+
+.window-control.minimize {
+  background: #ffbd2e;
+  color: #74500a;
+}
+
+.window-control.maximize {
+  background: #28c840;
+  color: #145c22;
+}
+
+.window-control:hover {
+  filter: brightness(1.2);
+}
+
+/* Remove default white button backgrounds */
+
+button {
+  background-color: transparent;
+}
+
+/* ================================
+   APP CONTENT AREA
+================================ */
+
+.app-content {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Secondary pages */
+.app-content>.page-container {
+  flex: 1;
+  min-height: 0;
+  padding: 22px;
+  overflow-y: auto;
+}

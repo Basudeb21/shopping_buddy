@@ -1,0 +1,17 @@
+{
+    "name": "birthday gift",
+    "category": "CHILDREN'S GIFTS",
+    "min_price": 1000.0,
+    "max_price": 2000.0,
+    "color": [],
+    "preferred_brands": [],
+    "size": null,
+    "additional_data": {
+        "recipient_age": 6,
+        "interests": [
+            "Harry Potter"
+        ],
+        "gift_type": "any kind of harry potter gift",
+        "gender": "male"
+    }
+}

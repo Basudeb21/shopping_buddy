@@ -1,0 +1,311 @@
+/* ================================
+   COMPARISON PAGE
+================================ */
+
+.comparison-page {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 0;
+}
+
+.comparison-total {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 7px 11px;
+    background: var(--accent-soft);
+    border: 1px solid rgba(54, 197, 232, 0.2);
+    border-radius: 5px;
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+/* ================================
+   TOOLBAR
+================================ */
+
+.comparison-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.comparison-filter {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 11px;
+    min-height: 36px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text-secondary);
+}
+
+.comparison-filter select {
+    min-width: 145px;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: var(--text-primary);
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.comparison-filter select option {
+    background: #131e2c;
+    color: var(--text-primary);
+}
+
+/* ================================
+   PRODUCT LIST
+================================ */
+
+.comparison-products {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.comparison-product-card {
+    display: grid;
+    grid-template-columns: 145px minmax(0, 1fr) 165px;
+    gap: 17px;
+    align-items: center;
+    padding: 15px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    transition: border-color 0.2s, background 0.2s;
+}
+
+.comparison-product-card:hover {
+    border-color: rgba(54, 197, 232, 0.35);
+    background: var(--panel-header);
+}
+
+/* ================================
+   PRODUCT IMAGE
+================================ */
+
+.comparison-image {
+    width: 145px;
+    height: 125px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0e1723;
+    border-radius: 7px;
+    overflow: hidden;
+    color: var(--text-muted);
+}
+
+.comparison-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 8px;
+}
+
+/* ================================
+   PRODUCT DETAILS
+================================ */
+
+.comparison-details {
+    min-width: 0;
+}
+
+.comparison-product-meta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+}
+
+.comparison-platform {
+    padding: 4px 8px;
+    background: rgba(54, 197, 232, 0.09);
+    border-radius: 4px;
+    color: var(--accent);
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.comparison-match {
+    padding: 4px 8px;
+    background: rgba(58, 201, 139, 0.1);
+    border-radius: 4px;
+    color: var(--success);
+    font-size: 9px;
+    font-weight: 600;
+}
+
+.comparison-details h3 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.comparison-brand {
+    margin: 5px 0 10px;
+    color: var(--text-muted);
+    font-size: 10px;
+}
+
+.comparison-product-stats {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-wrap: wrap;
+    color: var(--text-secondary);
+    font-size: 10px;
+}
+
+.comparison-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: #ffbd2e;
+}
+
+.comparison-seller {
+    margin: 9px 0 0;
+    color: var(--text-muted);
+    font-size: 10px;
+}
+
+/* ================================
+   PRICE SECTION
+================================ */
+
+.comparison-price-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 7px;
+}
+
+.comparison-card-price {
+    color: var(--accent);
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.comparison-price-section del {
+    color: var(--text-muted);
+    font-size: 10px;
+}
+
+.comparison-delivery {
+    color: var(--text-secondary);
+    font-size: 9px;
+}
+
+.comparison-buy-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 5px;
+    padding: 9px 12px;
+    background: var(--accent-soft);
+    border: 1px solid rgba(54, 197, 232, 0.25);
+    border-radius: 5px;
+    color: var(--accent);
+    font-size: 10px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.comparison-buy-button:hover {
+    background: rgba(54, 197, 232, 0.18);
+}
+
+/* ================================
+   EMPTY STATE
+================================ */
+
+.comparison-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    min-height: 250px;
+    gap: 10px;
+    color: var(--text-muted);
+    text-align: center;
+}
+
+.comparison-empty h3 {
+    margin: 0;
+    color: var(--text-primary);
+    font-size: 14px;
+}
+
+.comparison-empty p {
+    margin: 0;
+    font-size: 11px;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 900px) {
+    .comparison-product-card {
+        grid-template-columns: 110px minmax(0, 1fr);
+    }
+
+    .comparison-image {
+        width: 110px;
+        height: 110px;
+    }
+
+    .comparison-price-section {
+        grid-column: 2;
+        align-items: flex-start;
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 600px) {
+    .comparison-product-card {
+        grid-template-columns: 85px minmax(0, 1fr);
+        gap: 11px;
+        padding: 10px;
+    }
+
+    .comparison-image {
+        width: 85px;
+        height: 95px;
+    }
+
+    .comparison-details h3 {
+        font-size: 11px;
+    }
+
+    .comparison-price-section {
+        grid-column: 1 / -1;
+        padding-top: 10px;
+        border-top: 1px solid var(--border-subtle);
+        align-items: center;
+        justify-content: space-between;
+    }
+}
